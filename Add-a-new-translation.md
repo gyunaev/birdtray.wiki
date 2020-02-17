@@ -12,13 +12,13 @@ Thank you very much for your time and effort! To help you add a new translation 
             src/translations/main_de.ts
             src/translations/main_nl.ts
 +           src/translations/main_xx.ts
-    )
+            )
     set(DYN_TRANSLATION_FILES
             src/translations/dynamic_en.ts
             src/translations/dynamic_de.ts
             src/translations/dynamic_nl.ts
 +           src/translations/dynamic_xx.ts
-    )
+            )
 ```
 5. Now you can edit the new translation files as described [here](Edit-an-existing-translation).
 6. The `installer_xx.ts` file requires some extra attention: Near the top of the file you will find a `__LANGUAGE_NAME__` entry. The translation **must** be the name of one of the NSIS translation files [here](https://sourceforge.net/p/nsis/code/HEAD/tree/NSIS/trunk/Contrib/Language%20files/) without the file extension (e.g. `English.nsh` becomes `English`).
