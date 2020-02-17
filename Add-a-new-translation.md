@@ -20,7 +20,7 @@ Thank you very much for your time and effort! To help you add a new translation 
 +           src/translations/dynamic_xx.ts
     )
 ```
-5. Now you can edit the new translation files as described [here](edit-an-existing-translation).
+5. Now you can edit the new translation files as described [here](Edit-an-existing-translation).
 6. The `installer_xx.ts` file requires some extra attention: Near the top of the file you will find a `__LANGUAGE_NAME__` entry. The translation **must** be the name of one of the NSIS translation files [here](https://sourceforge.net/p/nsis/code/HEAD/tree/NSIS/trunk/Contrib/Language%20files/) without the file extension (e.g. `English.nsh` becomes `English`).
 7. We also need to add the translation of your language name to all `installer_xx.ts` files (including your new one). To do so add the following to the end of every `installer_xx.ts` file:
    ```xml
@@ -37,6 +37,8 @@ Thank you very much for your time and effort! To help you add a new translation 
         <translation>German</translation>
     </message>
    ```
+
+Once you are done, create a pull request with your changes to [the Birdtray repository](https://github.com/gyunaev/birdtray).
 
 ###### Language tag
 
