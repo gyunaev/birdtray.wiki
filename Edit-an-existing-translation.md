@@ -1,10 +1,10 @@
 # How to edit an existing translation
 
-To change an existing translation, you need to edit the `main_xx.ts`, `dynamic_xx.ts` and / or `installer_xx.ts` translation file of that language in the [translations directory](https://github.com/gyunaev/birdtray/tree/master/src/translations) (e.g. `main_de.ts`). The `xx` represents the [language tag](Add-a-new-translation#language-tag) of the language you want to change.
+To change an existing translation, you need to edit the `main_xx.ts`, `dynamic_xx.ts` and / or `installer_xx.ts` translation file of that language in the [translations directory](https://github.com/gyunaev/birdtray/tree/master/src/translations) (e.g. `main_de.ts`). The `xx` represents the [language tag](https://github.com/gyunaev/birdtray/wiki/Add-a-new-translation#language-tag) of the language you want to change.
 
 To edit these files you can use a text editor, but it is much easier to use the [Qt Linguist](https://doc.qt.io/qt-5/linguist-translators.html). If you use the Qt Linguist, be aware that it will show warnings when you edit the `installer_xx.ts` file, but you can safely ignore them.
 
-Once you are done, create a pull request with your changes to [the Birdtray repository](https://github.com/gyunaev/birdtray).
+Once you are done, you can add your Github username (and real name, if you want) to the [translators file](https://github.com/gyunaev/birdtray/wiki/Add-a-new-translation#translators-file). All that is left to do now is to create a pull request with your changes to [the Birdtray repository](https://github.com/gyunaev/birdtray).
 
 ## ⚠️ Things to watch out for when editing
 * `main_xx.ts` and `dynamic_xx.ts`:
