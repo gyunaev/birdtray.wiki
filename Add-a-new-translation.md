@@ -38,9 +38,11 @@ Thank you very much for your time and effort! To help you add a new translation 
     </message>
    ```
 
-Once you are done, you can add your Github username (and real name, if you want) to the [translators](https://github.com/gyunaev/birdtray/blob/master/src/res/translators.md) file. Birdtray will display the contents of this file when somebody opens the `Translators` dialog in the `About` tab in the settings. The file contains two lists. If you want to keep your translation updated, you can add your name to the `Active maintainers` list and we will notify you on Github a few weeks before we create a new release of Birdtray. Birdtray is in active development, the texts of the user interface can change and new texts are added. We really appreciate it if you are able to keep the translation updated and we want to make that as easy as possible for you. This way you don't have to constantly update the translation, only when we release a new version. If at any time you don't want do maintain the translation anymore, just move your name to the second list.
+Once you are done, you can add your Github username (and real name, if you want) to the [translators file](#translators-file). All that is left to do now is to create a pull request with your changes to [the Birdtray repository](https://github.com/gyunaev/birdtray). Thank you again for your effort!
 
-All that is left to do now is to create a pull request with your changes to [the Birdtray repository](https://github.com/gyunaev/birdtray). Thank you again for your effort! 😄
+###### Translators file
+
+The [translators file](https://github.com/gyunaev/birdtray/blob/master/src/res/translators.md) will be displayed by Birdtray when somebody opens the `Translators` dialog in the `About` tab in the settings. The file contains two lists. If you want to keep your translation updated, you can add your name to the `Active maintainers` list and we will notify you on Github a few weeks before we create a new release of Birdtray. Birdtray is in active development, the texts of the user interface can change and new texts are added. We really appreciate it if you are able to keep the translation updated and we want to make that as easy as possible for you. This way you don't have to constantly update the translation, only when we release a new version. If at any time you don't want to maintain the translation anymore, just move your name to the second list.
 
 ###### Language tag
 
