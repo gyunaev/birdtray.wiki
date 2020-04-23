@@ -29,7 +29,7 @@ Thank you very much for your time and effort! To help you add a new translation 
         <translation>XXX</translation>
     </message>
    ```
-   Replace the `xx` with the language code you used for your `installer_xx.ts` file and `XXX` with the translation of your    language name. If you don't know the translation in a particular language, use the English translation.
+   Replace the `xx` with the language code you used for your `installer_xx.ts` file and `XXX` with the translation of your    language name. You can use Google to find the translation of your language name in a particular language.
    For example, if you were to add German translations, you would add the following to the end of `installer_en.ts`:
    ```xml
     <message>
