@@ -38,7 +38,7 @@ Thank you very much for your time and effort! To help you add a new translation 
     </message>
    ```
 
-Once you are done, you can add your Github username (and real name, if you want) to the [translators file](#translators-file). All that is left to do now is to create a pull request with your changes to [the Birdtray repository](https://github.com/gyunaev/birdtray). Thank you again for your effort!
+Once you are done, you can add your Github username (and real name, if you want) to the [translators file](#translators-file). All that is left to do now is to create a pull request with your changes to [the Birdtray repository](https://github.com/gyunaev/birdtray). Please don't create one pull request per file, include all changes in one pull request. Thank you again for your effort!
 
 ###### Translators file
 
