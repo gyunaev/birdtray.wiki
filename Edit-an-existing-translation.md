@@ -6,6 +6,8 @@ To edit these files you can use a text editor, but it is much easier to use the 
 
 Once you are done, you can add your Github username (and real name, if you want) to the [translators file](https://github.com/gyunaev/birdtray/wiki/Add-a-new-translation#translators-file). All that is left to do now is to create a pull request with your changes to [the Birdtray repository](https://github.com/gyunaev/birdtray).
 
+Read [this](https://github.com/gyunaev/birdtray/wiki/Add-a-new-translation#after-submitting-the-pull-request) to learn what to do after submitting the pull request.
+
 ## ⚠️ Things to watch out for when editing
 * If the original text contains a `%` followed by a number or one character, that is a marker (e.g. `%1`). When Birdtray displays the text, it will replace the marker with some other text. It is therefore important, that your translation also contains the marker. Also make sure that you don't accidentally added a space between the `%` and the number.
 * If the original text contains spaces at the beginning or the end, or if it contains new lines, you will most likely want to keep them. For example, the text `<source> second delay</source>` is preceded by a number when displayed, which is why the text starts with a space.
