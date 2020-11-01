@@ -59,7 +59,8 @@ If you see red in the circle, it means that at least one mayor problem was found
 If you see a green check mark, your changes don't have any major problems.
 ![Green check mark](https://user-images.githubusercontent.com/6966049/97811566-bc431480-1c7b-11eb-9691-88467a83f1ed.png)
 
-But there might still be some minor issues. To see those, click on the ![Files changed](https://user-images.githubusercontent.com/6966049/97811626-20fe6f00-1c7c-11eb-8cb2-ba54c92a31ff.png) button and scroll down and look for comments like these: ![Warning comment](https://user-images.githubusercontent.com/6966049/97811733-bb5eb280-1c7c-11eb-95c4-e52f5b3ad2f0.png)
+But there might still be some minor issues. To see those, click on the ![Files changed](https://user-images.githubusercontent.com/6966049/97811626-20fe6f00-1c7c-11eb-8cb2-ba54c92a31ff.png) button and scroll down and look for comments like these:
+![Warning comment](https://user-images.githubusercontent.com/6966049/97811733-bb5eb280-1c7c-11eb-95c4-e52f5b3ad2f0.png)
 
 If the checks find a problem or some warnings, please edit the files in your pull request to address the problem.
 
