@@ -64,6 +64,33 @@ But there might still be some minor issues. To see those, click on the ![Files c
 
 If the checks find a problem or some warnings, please edit the files in your pull request to address the problem.
 
+If a warning is invalid (because your language handles things differently then what the checker expects), you can suppress the warning by adding a `translatorcomment` as shown here:
+
+```xml
+    <message>
+        <source>Some source text that ends in a dot.</source>
+        <translation>Some translation that does not end in a dot</translation>
+        <translatorcomment>checkTranslation ignore: punctuation_end_differ</translatorcomment>
+    </message>
+```
+
+<details>
+  <summary>If you are using the Qt Linguist you can use the <code>Translator comments for ...</code> field.</summary>
+
+  ![Qt Linguist UI](https://user-images.githubusercontent.com/6966049/105068973-bd692e00-5a81-11eb-98a5-0a0a7fd4c9ce.png)
+</details>
+
+<details>
+  <summary>The <code>punctuation_end_differ</code> in the example above is the id of the warning. It is included in brackets at the end of the message.</summary>
+
+  ![Warning with warning id in brackets at the end](https://user-images.githubusercontent.com/6966049/104781525-e5574980-5782-11eb-9587-0d5f15a409e8.png)
+</details>
+
+So if you want to suppress a different warning, then replace the `punctuation_end_differ` in the example above with the id of your warning. If you need to suppress multiple warnings for one translation, you can add multiple warning ids by separating them with a comma like this:
+```xml
+        <translatorcomment>checkTranslation ignore: punctuation_end_differ,indentation_wrong_end</translatorcomment>
+```
+
 ###### Translators file
 
 The [translators file](https://github.com/gyunaev/birdtray/blob/master/src/res/translators.md) will be displayed by Birdtray when somebody opens the `Translators` dialog in the `About` tab in the settings. The file contains two lists. If you want to keep your translation updated, you can add your name to the `Active maintainers` list and we will notify you on GitHub a few weeks before we create a new release of Birdtray. Birdtray is in active development, the texts of the user interface can change and new texts are added. We really appreciate it if you are able to keep the translation updated and we want to make that as easy as possible for you. This way you don't have to constantly update the translation, only when we release a new version. If at any time you don't want to maintain the translation anymore, just create a new pull request here on GitHub and move your name to the second list.
