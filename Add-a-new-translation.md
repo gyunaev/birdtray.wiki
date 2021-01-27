@@ -69,8 +69,8 @@ If a warning is invalid (because your language handles things differently then w
 ```xml
     <message>
         <source>Some source text that ends in a dot.</source>
-        <translation>Some translation that does not end in a dot</translation>
         <translatorcomment>checkTranslation ignore: punctuation_end_differ</translatorcomment>
+        <translation>Some translation that does not end in a dot</translation>
     </message>
 ```
 
