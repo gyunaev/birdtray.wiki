@@ -4,6 +4,8 @@ Thank you very much for your time and effort! To help you add a new translation 
 
 1. To add a new translation to Birdtray, you need to find out the [language tag](#language-tag) for the language you want to add.
 2. Once you now the language tag of your language, crate a copy of the `main_en.ts`, `dynamic_en.ts` and `installer_en.ts` files from [the translations directory](https://github.com/gyunaev/birdtray/tree/master/src/translations) in the same directory and replace the `en` with your language tag. You can use the short language tag (e.g. `en` instead of `en_US`), if there isn't another translation with the same short language tag already.
+   
+   To create the copies and make the changes it it best to create a fork of this repository using the button on the upper right on GitHub. Then you can make the changes in your fork and create one pull request in the end with all of your changes included, instead of creating one pull request per file, which is not preferred. If you need some guidance on how to work with forks, there is some help [here](https://github.com/firstcontributions/first-contributions) (ignore the `git` part and everything involving the command line, it is not required, you can do everything online with GitHub).
 3. Now open the new files with a text editor and find the line near the top that looks like this: `<TS version="2.1" language="en_US">`. Replace the `en_US` with your new language tag.
 4. In order for Birdtray to find the new translation files, you need to edit the [CMakeLists.txt](https://github.com/gyunaev/birdtray/blob/master/CMakeLists.txt) file and add them to the appropriate list. (Replace the `main_xx.ts` and `dynamic_xx.ts` with the real names of your new translation files):
 ```diff
