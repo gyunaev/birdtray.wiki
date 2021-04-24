@@ -53,7 +53,7 @@ Once you are done, you can add your GitHub username (and real name, if you want)
 
 ###### After submitting the pull request
 
-Once you submitted your pull request, you will see at the bottom of the pull request page that some automatic checks are performed  These can take a bit of time to complete, but once they do they will tell you if they fond some issues with your changes in the pull request.
+Once you submitted your pull request, you will see at the bottom of the pull request page that some automatic checks are performed. These can take a bit of time to complete, but once they are done they will tell you if they found some issues with your changes in the pull request.
 
 If you see red in the circle, it means that at least one mayor problem was found:
 ![Red circle](https://user-images.githubusercontent.com/6966049/97811971-73408f80-1c7e-11eb-9212-01716d1fc46b.png)
